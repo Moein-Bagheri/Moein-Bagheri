@@ -10,9 +10,9 @@
 | [Deep ECG lab](https://github.com/Moein-Bagheri/deep-ecg-lab) | GRU networks for heartbeat classification on MIT-BIH (five classes) and PTBDB (normal or abnormal). *TensorFlow* |
 | [Melodies as language](https://github.com/Moein-Bagheri/ngram-music-completion) | Persian melodies read as language: n-gram models finish the phrase, quarter-tones and all. *Language models · perplexity* |
 
-On the design and product side: [neural style transfer](https://github.com/Moein-Bagheri/neural-style-transfer), repainting a poster in the look of an art movement, and [DiaTech](https://github.com/Moein-Bagheri/diatech-product-case), interviews and MVP feedback for a type-2 diabetes self-care concept (team of four).
+On the design and product side: [Nazdika](https://github.com/Moein-Bagheri/tourism-ux-case-study), a city guide app taken from personas to 20 screens in Figma (team of three), and [DiaTech](https://github.com/Moein-Bagheri/diatech-product-case), interviews and MVP feedback for a type-2 diabetes self-care concept (team of four).
 
-Computer vision: [smile detection](https://github.com/Moein-Bagheri/smile-detector) and [hand-gesture detection](https://github.com/Moein-Bagheri/hand-gesture-recognition), both running live on a webcam.
+Computer vision: [smile detection](https://github.com/Moein-Bagheri/smile-detector) and [hand-gesture detection](https://github.com/Moein-Bagheri/hand-gesture-recognition), both running live on a webcam, and [neural style transfer](https://github.com/Moein-Bagheri/neural-style-transfer), repainting a poster in the look of an art movement.
 
 Every university project, course by course, is mapped on [moeinbagheri.com](https://moeinbagheri.com).
 
