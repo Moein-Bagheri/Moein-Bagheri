@@ -1,5 +1,3 @@
-# Seeking the best sounds worldwide
-
 ## Selected work
 
 | Project | What it shows |
